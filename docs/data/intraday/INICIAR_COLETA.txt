@@ -1,1 +1,1 @@
-Arquivo de gatilho para a primeira carga de candles de 5 minutos. Será removido pelo GitHub Actions após a coleta.
+Reexecutar a primeira carga intradiária usando o workflow atualizado com rebase antes do push.
