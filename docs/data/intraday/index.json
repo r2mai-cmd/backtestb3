@@ -1,5 +1,5 @@
 {
-  "updated": null,
+  "updated": "2026-12-22",
   "source": "Yahoo Finance via yfinance · fonte não oficial da B3",
   "base_interval": "5m",
   "derived_intervals": [
@@ -12,8 +12,5294 @@
   ],
   "lookback_days": 59,
   "timezone": "America/Sao_Paulo",
-  "assets_count": 0,
-  "assets": [],
-  "failed_count": 0,
-  "failed": []
+  "assets_count": 304,
+  "assets": [
+    {
+      "ticker": "AALR3",
+      "name": "ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.",
+      "rows": 1101,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 10:55:00",
+      "file": "AALR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ABCB4",
+      "name": "BANCO ABC BRASIL S/A",
+      "rows": 3267,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ABCB4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ABEV3",
+      "name": "AMBEV S.A",
+      "rows": 3262,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ABEV3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AERI3",
+      "name": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
+      "rows": 1322,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:55:00",
+      "file": "AERI3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AGRO3",
+      "name": "BRASILAGRO CIA BRAS DE PROP AGRICOLAS",
+      "rows": 3023,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AGRO3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ALLD3",
+      "name": "ALLIED TECNOLOGIA S.A.",
+      "rows": 3259,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ALLD3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ALOS3",
+      "name": "ALLOS S.A.",
+      "rows": 3251,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ALOS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ALPA3",
+      "name": "ALPARGATAS",
+      "rows": 408,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 16:25:00",
+      "file": "ALPA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ALPA4",
+      "name": "ALPARGATAS",
+      "rows": 3262,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ALPA4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ALPK3",
+      "name": "ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A.",
+      "rows": 2647,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:05:00",
+      "file": "ALPK3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ALUP11",
+      "name": "ALUPAR INVESTIMENTO S/A",
+      "rows": 3259,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ALUP11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ALUP3",
+      "name": "ALUPAR INVESTIMENTO S/A",
+      "rows": 746,
+      "start": "2026-10-26 10:00:00",
+      "end": "2026-12-22 10:30:00",
+      "file": "ALUP3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ALUP4",
+      "name": "ALUPAR INVESTIMENTO S/A",
+      "rows": 1255,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "ALUP4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AMAR3",
+      "name": "MARISA LOJAS SA",
+      "rows": 3056,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AMAR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AMER3",
+      "name": "AMERICANAS S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "rows": 3246,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AMER3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AMOB3",
+      "name": "VAMOS COMÉRCIO DE MÁQUINAS LINHA AMARELA S.A.",
+      "rows": 1749,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:05:00",
+      "file": "AMOB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ANIM3",
+      "name": "ANIMA HOLDING S/A",
+      "rows": 3251,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ANIM3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ARML3",
+      "name": "ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A.",
+      "rows": 3247,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ARML3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ASAI3",
+      "name": "SENDAS DISTRIBUIDORA S.A.",
+      "rows": 3241,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ASAI3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ATED3",
+      "name": "ATOM EDUCAÇÃO E EDITORA S.A.",
+      "rows": 215,
+      "start": "2026-10-26 10:00:00",
+      "end": "2026-12-21 16:35:00",
+      "file": "ATED3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AUAU3",
+      "name": "UNIÃO PET PARTICIPAÇÕES S.A.",
+      "rows": 3261,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AUAU3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AURE3",
+      "name": "AUREN ENERGIA S.A",
+      "rows": 3248,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AURE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AXIA3",
+      "name": "AXIA ENERGIA S.A.",
+      "rows": 3243,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AXIA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AXIA7",
+      "name": "AXIA ENERGIA S.A.",
+      "rows": 3217,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AXIA7_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AZEV3",
+      "name": "AZEVEDO & TRAVASSOS",
+      "rows": 3213,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AZEV3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AZEV4",
+      "name": "AZEVEDO & TRAVASSOS",
+      "rows": 3171,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AZEV4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AZTE3",
+      "name": "AZEVEDO & TRAVASSOS ENERGIA S.A.",
+      "rows": 1979,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AZTE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AZUL3",
+      "name": "AZUL S.A.",
+      "rows": 2817,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AZUL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "AZZA3",
+      "name": "AZZAS 2154 S.A.",
+      "rows": 3248,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "AZZA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "B3SA3",
+      "name": "B3",
+      "rows": 3238,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "B3SA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BALM4",
+      "name": "BAUMER",
+      "rows": 159,
+      "start": "2026-10-26 15:55:00",
+      "end": "2026-12-22 11:05:00",
+      "file": "BALM4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BAZA3",
+      "name": "BANCO DA AMAZONIA S.A.",
+      "rows": 567,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:15:00",
+      "file": "BAZA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BBAS3",
+      "name": "BANCO DO BRASIL S.A.",
+      "rows": 3259,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BBAS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BBDC3",
+      "name": "BANCO BRADESCO S.A.",
+      "rows": 3253,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BBDC3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BBDC4",
+      "name": "BANCO BRADESCO S.A.",
+      "rows": 3256,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BBDC4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BBSE3",
+      "name": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
+      "rows": 3261,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BBSE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BEEF3",
+      "name": "MINERVA S/A",
+      "rows": 3252,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BEEF3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BEES3",
+      "name": "BANESTES S/A",
+      "rows": 1038,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "BEES3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BEES4",
+      "name": "BANESTES S/A",
+      "rows": 483,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:40:00",
+      "file": "BEES4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BGIP4",
+      "name": "BANESE",
+      "rows": 137,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:35:00",
+      "file": "BGIP4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BHIA3",
+      "name": "PONTO FRIO",
+      "rows": 3211,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BHIA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BIED3",
+      "name": "BIOMA EDUCAÇÃO S.A.",
+      "rows": 195,
+      "start": "2026-11-03 10:35:00",
+      "end": "2026-12-22 10:05:00",
+      "file": "BIED3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BIOM3",
+      "name": "BIOMM SA",
+      "rows": 1210,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BIOM3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BLAU3",
+      "name": "BLAU FARMACÊUTICA S.A.",
+      "rows": 3236,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BLAU3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BMEB3",
+      "name": "BANCO MERCANTIL DO BRASIL S/A",
+      "rows": 345,
+      "start": "2026-10-26 11:15:00",
+      "end": "2026-12-22 10:00:00",
+      "file": "BMEB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BMEB4",
+      "name": "BANCO MERCANTIL DO BRASIL S/A",
+      "rows": 1666,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BMEB4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BMGB4",
+      "name": "BANCO BMG S/A",
+      "rows": 3264,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BMGB4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BMKS3",
+      "name": "MONARK",
+      "rows": 330,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:20:00",
+      "file": "BMKS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BMOB3",
+      "name": "BEMOBI MOBILE TECH S.A.",
+      "rows": 3244,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BMOB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BOBR4",
+      "name": "BOMBRIL S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "rows": 249,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 12:55:00",
+      "file": "BOBR4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BOVA11",
+      "name": "BOVA11",
+      "rows": 3225,
+      "start": "2026-10-26 10:05:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BOVA11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BPAC11",
+      "name": "BANCO UBS PACTUAL S/A",
+      "rows": 3243,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BPAC11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BPAC3",
+      "name": "BANCO UBS PACTUAL S/A",
+      "rows": 1582,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "BPAC3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BPAC5",
+      "name": "BANCO UBS PACTUAL S/A",
+      "rows": 701,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:10:00",
+      "file": "BPAC5_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BRAP3",
+      "name": "BRADESPAR S/A",
+      "rows": 2407,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BRAP3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BRAP4",
+      "name": "BRADESPAR S/A",
+      "rows": 3256,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BRAP4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BRAV3",
+      "name": "BRAVA ENERGIA S.A.",
+      "rows": 3253,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BRAV3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BRBI11",
+      "name": "BRBI BR PARTNERS S.A",
+      "rows": 3263,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BRBI11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BRKM3",
+      "name": "BRASKEM",
+      "rows": 894,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BRKM3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BRKM5",
+      "name": "BRASKEM",
+      "rows": 3234,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "BRKM5_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BRSR3",
+      "name": "BANRISUL S/A",
+      "rows": 519,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:30:00",
+      "file": "BRSR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BRSR6",
+      "name": "BANRISUL S/A",
+      "rows": 3264,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BRSR6_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "BRST3",
+      "name": "BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A.",
+      "rows": 3184,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "BRST3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CAMB3",
+      "name": "PENALTY",
+      "rows": 1353,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 10:45:00",
+      "file": "CAMB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CAML3",
+      "name": "CAMIL ALIMENTOS S/A",
+      "rows": 3256,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CAML3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CASH3",
+      "name": "MELIUZ S.A.",
+      "rows": 3242,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CASH3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CBAV3",
+      "name": "COMPANHIA BRASILEIRA DE ALUMINIO",
+      "rows": 3236,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CBAV3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CEAB3",
+      "name": "C&A MODAS LTDA",
+      "rows": 3243,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CEAB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CEBR3",
+      "name": "CEB - COMPANHIA ENERGÉTICA DE BRASÍLIA",
+      "rows": 479,
+      "start": "2026-10-26 10:00:00",
+      "end": "2026-12-22 11:00:00",
+      "file": "CEBR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CEBR5",
+      "name": "CEB - COMPANHIA ENERGÉTICA DE BRASÍLIA",
+      "rows": 408,
+      "start": "2026-10-26 10:00:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CEBR5_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CEBR6",
+      "name": "CEB - COMPANHIA ENERGÉTICA DE BRASÍLIA",
+      "rows": 322,
+      "start": "2026-10-26 10:00:00",
+      "end": "2026-12-22 10:55:00",
+      "file": "CEBR6_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CGAS5",
+      "name": "COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS",
+      "rows": 187,
+      "start": "2026-10-26 10:00:00",
+      "end": "2026-12-22 10:05:00",
+      "file": "CGAS5_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CGRA3",
+      "name": "GRAZZIOTIN",
+      "rows": 160,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-17 16:15:00",
+      "file": "CGRA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CGRA4",
+      "name": "GRAZZIOTIN",
+      "rows": 494,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 14:55:00",
+      "file": "CGRA4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CLSC4",
+      "name": "CELESC",
+      "rows": 1163,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:40:00",
+      "file": "CLSC4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CMIG3",
+      "name": "CEMIG",
+      "rows": 2346,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:05:00",
+      "file": "CMIG3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CMIG4",
+      "name": "CEMIG",
+      "rows": 3263,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CMIG4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CMIN3",
+      "name": "CSN MINERAÇÃO S.A",
+      "rows": 3254,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CMIN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "COCE5",
+      "name": "CIA ENERG CEARA - COELCE",
+      "rows": 286,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:50:00",
+      "file": "COCE5_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "COGN3",
+      "name": "KROTON EDUCACIONAL S.A.",
+      "rows": 3253,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "COGN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CPFE3",
+      "name": "CPFL ENERGIA S.A.",
+      "rows": 3259,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CPFE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CPLE3",
+      "name": "COPEL",
+      "rows": 2836,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CPLE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CRPG5",
+      "name": "MILLENNIUM INORGANIC CHEMICALS DO BRASIL",
+      "rows": 202,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:00:00",
+      "file": "CRPG5_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CSAN3",
+      "name": "COSAN SA INDUSTRIA E COMERCIO",
+      "rows": 3238,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "CSAN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CSED3",
+      "name": "CRUZEIRO DO SUL EDUCACIONAL S.A.",
+      "rows": 3132,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CSED3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CSMG3",
+      "name": "COPASA MG",
+      "rows": 3255,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "CSMG3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CSNA3",
+      "name": "CSN",
+      "rows": 3243,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "CSNA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CSUD3",
+      "name": "CSU DIGITAL S.A.",
+      "rows": 2063,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CSUD3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CTAX3",
+      "name": "CONTAX PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "rows": 126,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CTAX3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CURY3",
+      "name": "CURY CONSTRUTORA E INCORPORADORA S.A.",
+      "rows": 3254,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "CURY3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CVCB3",
+      "name": "CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA",
+      "rows": 3256,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CVCB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CXSE3",
+      "name": "CAIXA SEGURIDADE PARTICIPAÇÕES S.A.",
+      "rows": 3262,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "CXSE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CYRE3",
+      "name": "CYRELA BRAZIL REALTY S.A.",
+      "rows": 3244,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "CYRE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "CYRE4",
+      "name": "CYRELA BRAZIL REALTY S.A.",
+      "rows": 3150,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "CYRE4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "DASA3",
+      "name": "DIAGNOSTICOS DA AMERICA SA",
+      "rows": 3249,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "DASA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "DESK3",
+      "name": "DESKTOP S.A",
+      "rows": 3145,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "DESK3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "DEXP3",
+      "name": "DEXXOS PARTICPAÇÕES S.A.",
+      "rows": 3169,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "DEXP3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "DEXP4",
+      "name": "DEXXOS PARTICPAÇÕES S.A.",
+      "rows": 368,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 10:45:00",
+      "file": "DEXP4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "DIRR3",
+      "name": "DIRECIONAL ENGENHARIA SA",
+      "rows": 3252,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "DIRR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "DMVF3",
+      "name": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A.",
+      "rows": 2561,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "DMVF3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "DOTZ3",
+      "name": "DOTZ S.A",
+      "rows": 1207,
+      "start": "2026-10-26 10:55:00",
+      "end": "2026-12-22 11:05:00",
+      "file": "DOTZ3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "DXCO3",
+      "name": "DEXCO S.A.",
+      "rows": 3256,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "DXCO3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "EALT4",
+      "name": "ELECTRO AÇO ALTONA S/A",
+      "rows": 548,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-21 16:45:00",
+      "file": "EALT4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ECOM3",
+      "name": "ECONOMATICA S.A.",
+      "rows": 381,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 15:45:00",
+      "file": "ECOM3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ECOR3",
+      "name": "ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A.",
+      "rows": 3257,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "ECOR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "EGIE3",
+      "name": "TRACTEBEL ENERGIA",
+      "rows": 3261,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "EGIE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "EMBJ3",
+      "name": "EMBRAER",
+      "rows": 3261,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "EMBJ3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ENEV3",
+      "name": "ENEVA SA",
+      "rows": 3244,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "ENEV3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ENGI11",
+      "name": "ENERGISA",
+      "rows": 3243,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "ENGI11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ENGI3",
+      "name": "ENERGISA",
+      "rows": 734,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ENGI3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ENGI4",
+      "name": "ENERGISA",
+      "rows": 750,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 16:30:00",
+      "file": "ENGI4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ENJU3",
+      "name": "ENJOEI S.A.",
+      "rows": 3015,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ENJU3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ENMT3",
+      "name": "ENERGISA MATO GROSSO - DISTRIBUIDORA DE ENERGIA S.A.",
+      "rows": 100,
+      "start": "2026-10-27 13:15:00",
+      "end": "2026-12-22 10:30:00",
+      "file": "ENMT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "EPAR3",
+      "name": "EMBPAR PARTICIPAÇÕES S/A",
+      "rows": 276,
+      "start": "2026-10-26 10:00:00",
+      "end": "2026-12-22 10:50:00",
+      "file": "EPAR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "EQPA3",
+      "name": "EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A.",
+      "rows": 1027,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:05:00",
+      "file": "EQPA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "EQTL3",
+      "name": "EQUATORIAL S.A.",
+      "rows": 3243,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "EQTL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ESPA3",
+      "name": "MPM CORPÓREOS S.A.",
+      "rows": 1497,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "ESPA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ETER3",
+      "name": "ETERNIT",
+      "rows": 3035,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ETER3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "EUCA4",
+      "name": "EUCATEX",
+      "rows": 2689,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "EUCA4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "EVEN3",
+      "name": "EVEN",
+      "rows": 3258,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "EVEN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "EZTC3",
+      "name": "EZ TEC EMPREEND. E PARTICIPAÇÕES S/A",
+      "rows": 3245,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "EZTC3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "FESA3",
+      "name": "FERBASA",
+      "rows": 119,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 15:45:00",
+      "file": "FESA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "FESA4",
+      "name": "FERBASA",
+      "rows": 3257,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "FESA4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "FHER3",
+      "name": "FERTILIZANTES HERINGER SA",
+      "rows": 247,
+      "start": "2026-10-26 10:00:00",
+      "end": "2026-12-22 10:25:00",
+      "file": "FHER3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "FIQE3",
+      "name": "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+      "rows": 3236,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "FIQE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "FLRY3",
+      "name": "FLEURY SA",
+      "rows": 3243,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "FLRY3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "FRAS3",
+      "name": "FRASLE MOBILITY S.A.",
+      "rows": 3160,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "FRAS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "GFSA3",
+      "name": "GAFISA",
+      "rows": 2613,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "GFSA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "GGBR3",
+      "name": "GERDAU S.A.",
+      "rows": 1346,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "GGBR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "GGBR4",
+      "name": "GERDAU S.A.",
+      "rows": 3250,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "GGBR4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "GGPS3",
+      "name": "GPS PARTICIPAÇÕES E EMPREENDIMENTOS S/A",
+      "rows": 3259,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "GGPS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "GMAT3",
+      "name": "GRUPO MATEUS S.A.",
+      "rows": 3261,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "GMAT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "GOAU3",
+      "name": "METALÚRGICA GERDAU",
+      "rows": 1665,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "GOAU3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "GOAU4",
+      "name": "METALÚRGICA GERDAU",
+      "rows": 3249,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "GOAU4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "GRND3",
+      "name": "GRENDENE SA",
+      "rows": 3268,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "GRND3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "HAGA4",
+      "name": "HAGA",
+      "rows": 315,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 14:25:00",
+      "file": "HAGA4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "HAPV3",
+      "name": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+      "rows": 3240,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "HAPV3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "HBOR3",
+      "name": "HELBOR",
+      "rows": 2568,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "HBOR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "HBRE3",
+      "name": "HBR REALTY EMPREENDIMENTOS IMOBILIÁRIOS S.A.",
+      "rows": 3228,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "HBRE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "HBSA3",
+      "name": "HIDROVIAS DO BRASIL S.A.",
+      "rows": 3230,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "HBSA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "HYPE3",
+      "name": "HYPERA PHARMA S/A",
+      "rows": 3247,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "HYPE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "IFCM3",
+      "name": "INFRACOMMERCE CXAAS S.A.",
+      "rows": 1238,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "IFCM3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "IGTI11",
+      "name": "IGUATEMI S.A.",
+      "rows": 3245,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "IGTI11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "IGTI3",
+      "name": "IGUATEMI S.A.",
+      "rows": 903,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:45:00",
+      "file": "IGTI3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "INEP3",
+      "name": "INEPAR S/A",
+      "rows": 698,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "INEP3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "INEP4",
+      "name": "INEPAR S/A",
+      "rows": 507,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:05:00",
+      "file": "INEP4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "INTB3",
+      "name": "INTELBRAS S.A.",
+      "rows": 3257,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "INTB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "IRBR3",
+      "name": "IRB - BRASIL RESSEGUROS S.A.",
+      "rows": 3266,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "IRBR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ISAE3",
+      "name": "CTEEP",
+      "rows": 289,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 16:55:00",
+      "file": "ISAE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ISAE4",
+      "name": "CTEEP",
+      "rows": 3250,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "ISAE4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ITSA3",
+      "name": "ITAÚSA",
+      "rows": 3025,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ITSA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ITSA4",
+      "name": "ITAÚSA",
+      "rows": 3259,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "ITSA4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ITUB3",
+      "name": "ITAÚ UNIBANCO",
+      "rows": 3262,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "ITUB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ITUB4",
+      "name": "ITAÚ UNIBANCO",
+      "rows": 3258,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "ITUB4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "JALL3",
+      "name": "JALLES MACHADO S.A",
+      "rows": 3166,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "JALL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "JFEN3",
+      "name": "JOÃO FORTES ENGENHARIA S.A.",
+      "rows": 561,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:55:00",
+      "file": "JFEN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "JHSF3",
+      "name": "JHSF",
+      "rows": 3264,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "JHSF3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "JSLG3",
+      "name": "JSL S.A.",
+      "rows": 3264,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "JSLG3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "KEPL3",
+      "name": "KEPLER WEBER SA",
+      "rows": 3249,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "KEPL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "KLBN11",
+      "name": "KLABIN",
+      "rows": 3259,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "KLBN11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "KLBN3",
+      "name": "KLABIN",
+      "rows": 3203,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "KLBN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "KLBN4",
+      "name": "KLABIN",
+      "rows": 3266,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "KLBN4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LAND3",
+      "name": "TS AGRO S.A.",
+      "rows": 1478,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "LAND3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LAVV3",
+      "name": "LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A",
+      "rows": 3254,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "LAVV3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LEVE3",
+      "name": "MAHLE METAL LEVE",
+      "rows": 3261,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "LEVE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LIGT3",
+      "name": "LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "rows": 3256,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "LIGT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LJQQ3",
+      "name": "LOJAS QUERO-QUERO S.A.",
+      "rows": 3229,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "LJQQ3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LOGG3",
+      "name": "LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.",
+      "rows": 3260,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "LOGG3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LOGN3",
+      "name": "LOG-IN LOGISTICA INTERMODAL SA",
+      "rows": 743,
+      "start": "2026-10-26 11:05:00",
+      "end": "2026-12-22 10:55:00",
+      "file": "LOGN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LPSB3",
+      "name": "LOPES",
+      "rows": 2392,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "LPSB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LREN3",
+      "name": "RENNER",
+      "rows": 3248,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "LREN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LUPA3",
+      "name": "LUPATECH",
+      "rows": 401,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:00:00",
+      "file": "LUPA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LUXM4",
+      "name": "TREVISA INVESTIMENTOS SA",
+      "rows": 167,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:55:00",
+      "file": "LUXM4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "LWSA3",
+      "name": "LWSA S/A",
+      "rows": 3260,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "LWSA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MATD3",
+      "name": "HOSPITAL MATER DEI S.A.",
+      "rows": 2918,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MATD3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MBRF3",
+      "name": "MARFRIG",
+      "rows": 3261,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MBRF3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MDIA3",
+      "name": "M DIAS BRANCO SA IND E COM DE ALIMENTOS",
+      "rows": 3249,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MDIA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MDNE3",
+      "name": "MOURA DUBEUX",
+      "rows": 3258,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "MDNE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MEAL3",
+      "name": "INTERNATIONAL MEAL COMAPANY ALIMENTAÇÃO S.A.",
+      "rows": 1236,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "MEAL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MELK3",
+      "name": "MELNICK EVEN DESENVOLVIMENTO IMOBILIÁRIO S.A.",
+      "rows": 3226,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MELK3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MGEL4",
+      "name": "MANGELS",
+      "rows": 113,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-15 16:20:00",
+      "file": "MGEL4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MGLU3",
+      "name": "MAGAZINE LUIZA SA",
+      "rows": 3227,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MGLU3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MILS3",
+      "name": "MILLS ESTRUTURAS E SERVIÇOS DE ENGENHARIA S/A",
+      "rows": 3181,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "MILS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MLAS3",
+      "name": "GRUPO MULTILASER S.A.",
+      "rows": 3258,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MLAS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MNPR3",
+      "name": "MINUPAR",
+      "rows": 564,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-21 16:45:00",
+      "file": "MNPR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MOTV3",
+      "name": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+      "rows": 3226,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MOTV3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MOVI3",
+      "name": "MOVIDA PARTICIPAÇÕES S.A.",
+      "rows": 3244,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MOVI3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MRVE3",
+      "name": "MRV ENGENHARIA",
+      "rows": 3239,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MRVE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MTRE3",
+      "name": "MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A.",
+      "rows": 3219,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MTRE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MULT3",
+      "name": "MULTIPLAN",
+      "rows": 3242,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "MULT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "MYPK3",
+      "name": "IOCHPE-MAXION",
+      "rows": 3259,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "MYPK3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "NATU3",
+      "name": "NATURA COSMETICOS SA",
+      "rows": 3243,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "NATU3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "NUTR3",
+      "name": "NUTRIPLANT",
+      "rows": 594,
+      "start": "2026-10-26 10:55:00",
+      "end": "2026-12-22 10:35:00",
+      "file": "NUTR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "OBTC3",
+      "name": "ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO",
+      "rows": 3269,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "OBTC3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "OFSA3",
+      "name": "OUROFINO S.A.",
+      "rows": 303,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:15:00",
+      "file": "OFSA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ONCO3",
+      "name": "ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A.",
+      "rows": 3223,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "ONCO3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "OPCT3",
+      "name": "OCEANPACT SERVIÇOS MARÍTIMOS S.A.",
+      "rows": 3251,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "OPCT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ORVR3",
+      "name": "ORIZON VALORIZAÇÃO DE RESÍDUOS S.A.",
+      "rows": 3260,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "ORVR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PASS3",
+      "name": "COMPASS GÁS E ENERGIA S.A.",
+      "rows": 3262,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "PASS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PCAR3",
+      "name": "PÃO DE AÇÚCAR",
+      "rows": 3262,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "PCAR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PDGR3",
+      "name": "PDG REALTY SA EMPREENDIMENTOS E PARTS",
+      "rows": 1757,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:05:00",
+      "file": "PDGR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PDTC3",
+      "name": "--",
+      "rows": 801,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:30:00",
+      "file": "PDTC3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PETR3",
+      "name": "PETROBRAS",
+      "rows": 3246,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "PETR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PETR4",
+      "name": "PETROBRAS",
+      "rows": 3247,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "PETR4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PFRM3",
+      "name": "PROFARMA",
+      "rows": 3123,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "PFRM3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PGMN3",
+      "name": "EMPREENDIMENTOS PAGUE MENOS SA",
+      "rows": 3255,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "PGMN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PINE3",
+      "name": "BANCO PINE S/A",
+      "rows": 411,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 10:35:00",
+      "file": "PINE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PINE4",
+      "name": "BANCO PINE S/A",
+      "rows": 3258,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "PINE4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PLPL3",
+      "name": "PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.",
+      "rows": 3259,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "PLPL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PMAM3",
+      "name": "PARANAPANEMA S.A.",
+      "rows": 2701,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "PMAM3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PNVL3",
+      "name": "PANVEL FARMÁCIAS",
+      "rows": 3255,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "PNVL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "POMO3",
+      "name": "MARCOPOLO",
+      "rows": 3269,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "POMO3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "POMO4",
+      "name": "MARCOPOLO",
+      "rows": 3257,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "POMO4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "POSI3",
+      "name": "POSITIVO INFORMATICA SA",
+      "rows": 3197,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "POSI3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PRIO3",
+      "name": "PETRO RIO S.A.",
+      "rows": 3239,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "PRIO3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PRNR3",
+      "name": "PRINER SERVIÇOS INDUSTRIAIS S.A.",
+      "rows": 3250,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "PRNR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PSSA3",
+      "name": "PORTO SEGURO SA",
+      "rows": 3256,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "PSSA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "PTBL3",
+      "name": "PORTOBELLO S/A",
+      "rows": 2537,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "PTBL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "QUAL3",
+      "name": "QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A.",
+      "rows": 3256,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "QUAL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RADL3",
+      "name": "DROGASIL SA",
+      "rows": 3245,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "RADL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RAIL3",
+      "name": "ALL - AMÉRICA LATINA LOGÍSTICA S.A.",
+      "rows": 3251,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "RAIL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RAIZ4",
+      "name": "RAÍZEN S.A.",
+      "rows": 402,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-10-30 16:50:00",
+      "file": "RAIZ4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RANI3",
+      "name": "IRANI PAPEL E EMBALAGEM S.A.",
+      "rows": 3256,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "RANI3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RAPT3",
+      "name": "RANDON S.A. IMPLEMENTOS E PARTICIPAÇÕES",
+      "rows": 1046,
+      "start": "2026-10-26 12:15:00",
+      "end": "2026-12-22 10:20:00",
+      "file": "RAPT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RAPT4",
+      "name": "RANDON S.A. IMPLEMENTOS E PARTICIPAÇÕES",
+      "rows": 3260,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "RAPT4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RCSL3",
+      "name": "RECRUSUL",
+      "rows": 788,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "RCSL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RCSL4",
+      "name": "RECRUSUL",
+      "rows": 2465,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "RCSL4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RDOR3",
+      "name": "REDE D'OR SÃO LUIZ S.A.",
+      "rows": 3253,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "RDOR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RECV3",
+      "name": "PETRORECÔNCAVO S.A.",
+      "rows": 3265,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "RECV3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "REDE3",
+      "name": "REDE ENERGIA PARTICIPAÇÕES S.A.",
+      "rows": 149,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "REDE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RENT3",
+      "name": "LOCALIZA RENT A CAR",
+      "rows": 3246,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "RENT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RENT4",
+      "name": "LOCALIZA RENT A CAR",
+      "rows": 3044,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "RENT4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RIAA3",
+      "name": "GUARARAPES CONFECÇÕES",
+      "rows": 3259,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "RIAA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RNEW3",
+      "name": "RENOVA ENERGIA S/A",
+      "rows": 721,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:30:00",
+      "file": "RNEW3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RNEW4",
+      "name": "RENOVA ENERGIA S/A",
+      "rows": 795,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:00:00",
+      "file": "RNEW4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "ROMI3",
+      "name": "ROMI S.A.",
+      "rows": 2936,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "ROMI3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RSID3",
+      "name": "ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "rows": 197,
+      "start": "2026-11-09 10:15:00",
+      "end": "2026-12-18 16:50:00",
+      "file": "RSID3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "RSUL4",
+      "name": "METALURGICA RIOSULENSE S/A",
+      "rows": 374,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-21 15:25:00",
+      "file": "RSUL4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SANB11",
+      "name": "BANCO SANTANDER (BRASIL) S.A.",
+      "rows": 3260,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SANB11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SANB3",
+      "name": "BANCO SANTANDER (BRASIL) S.A.",
+      "rows": 2795,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "SANB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SANB4",
+      "name": "BANCO SANTANDER (BRASIL) S.A.",
+      "rows": 2878,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "SANB4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SAPR11",
+      "name": "SANEPAR",
+      "rows": 3259,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SAPR11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SAPR3",
+      "name": "SANEPAR",
+      "rows": 3136,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SAPR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SAPR4",
+      "name": "SANEPAR",
+      "rows": 3269,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SAPR4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SAUD3",
+      "name": "BRADSAÚDE S.A.",
+      "rows": 3263,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SAUD3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SBFG3",
+      "name": "GRUPO SBF S.A.",
+      "rows": 3246,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SBFG3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SBSP3",
+      "name": "SABESP",
+      "rows": 3243,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SBSP3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SCAR3",
+      "name": "SÃO CARLOS EMPREEND.E PARTICIPAÇÕES S.A.",
+      "rows": 1077,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:55:00",
+      "file": "SCAR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SEER3",
+      "name": "SER EDUCACIONAL S.A.",
+      "rows": 3258,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SEER3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SEQL3",
+      "name": "SEQUOIA LOGÍSTICA E TRANSPORTES S.A.",
+      "rows": 1444,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:55:00",
+      "file": "SEQL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SHUL4",
+      "name": "SCHULZ",
+      "rows": 3224,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "SHUL4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SIMH3",
+      "name": "SIMPAR S.A.",
+      "rows": 3249,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SIMH3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SLCE3",
+      "name": "SLC AGRICOLA SA",
+      "rows": 3268,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SLCE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SMFT3",
+      "name": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+      "rows": 3250,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SMFT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SMTO3",
+      "name": "SÃO MARTINHO SA",
+      "rows": 3261,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SMTO3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SNSY5",
+      "name": "SANSUY S.A. INDÚSTRIA DE PLÁSTICOS",
+      "rows": 111,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-22 11:05:00",
+      "file": "SNSY5_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SOJA3",
+      "name": "BOA SAFRA SEMENTES S.A.",
+      "rows": 3257,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SOJA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SUZB3",
+      "name": "SUZANO PAPEL E CELULOSE SA",
+      "rows": 3257,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "SUZB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "SYNE3",
+      "name": "SYN PROP & TECH S.A.",
+      "rows": 3111,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "SYNE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TAEE11",
+      "name": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+      "rows": 3263,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "TAEE11_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TAEE3",
+      "name": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+      "rows": 2939,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "TAEE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TAEE4",
+      "name": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+      "rows": 3220,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "TAEE4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TASA3",
+      "name": "TAURUS ARMAS S.A.",
+      "rows": 1355,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:00:00",
+      "file": "TASA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TASA4",
+      "name": "TAURUS ARMAS S.A.",
+      "rows": 3244,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "TASA4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TCSA3",
+      "name": "TECNISA S/A",
+      "rows": 1802,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "TCSA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TECN3",
+      "name": "TECHNOS SA",
+      "rows": 1641,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "TECN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TELB3",
+      "name": "TELEBRAS",
+      "rows": 213,
+      "start": "2026-10-26 11:15:00",
+      "end": "2026-12-16 15:00:00",
+      "file": "TELB3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TELB4",
+      "name": "TELEBRAS",
+      "rows": 262,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 15:55:00",
+      "file": "TELB4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TEND3",
+      "name": "CONSTRUTORA TENDA S/A",
+      "rows": 3244,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "TEND3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TFCO4",
+      "name": "TRACK & FIELD CO S.A",
+      "rows": 3250,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "TFCO4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TGMA3",
+      "name": "TEGMA GESTÃO LOGÍSTICA SA",
+      "rows": 3214,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "TGMA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TIMS3",
+      "name": "TIM S.A.",
+      "rows": 3263,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "TIMS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TOKY3",
+      "name": "GRUPO TOKY S.A. - EM RECUPERAÇÃO JUDICIAL",
+      "rows": 594,
+      "start": "2026-10-26 10:00:00",
+      "end": "2026-12-21 16:55:00",
+      "file": "TOKY3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TOTS3",
+      "name": "TOTVS S.A",
+      "rows": 3248,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "TOTS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TPIS3",
+      "name": "TPI",
+      "rows": 1833,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "TPIS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TRIS3",
+      "name": "TRISUL",
+      "rows": 3070,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "TRIS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TTEN3",
+      "name": "TRÊS TENTOS AGROINDUSTRIAL S.A.",
+      "rows": 3263,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "TTEN3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "TUPY3",
+      "name": "TUPY",
+      "rows": 3260,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "TUPY3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "UCAS3",
+      "name": "UNICASA INDÚSTRIA DE MÓVEIS S.A.",
+      "rows": 1170,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "UCAS3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "UGPA3",
+      "name": "ULTRAPAR PARTICIPAÇÕES SA",
+      "rows": 3252,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "UGPA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "UNIP3",
+      "name": "UNIPAR CARBOCLORO S.A.",
+      "rows": 737,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:00:00",
+      "file": "UNIP3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "UNIP5",
+      "name": "UNIPAR CARBOCLORO S.A.",
+      "rows": 182,
+      "start": "2026-10-26 15:05:00",
+      "end": "2026-12-21 16:45:00",
+      "file": "UNIP5_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "UNIP6",
+      "name": "UNIPAR CARBOCLORO S.A.",
+      "rows": 3251,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "UNIP6_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "USIM3",
+      "name": "USIMINAS",
+      "rows": 3173,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "USIM3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "USIM5",
+      "name": "USIMINAS",
+      "rows": 3258,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "USIM5_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VALE3",
+      "name": "VALE",
+      "rows": 3260,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "VALE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VAMO3",
+      "name": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+      "rows": 3246,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "VAMO3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VBBR3",
+      "name": "VIBRA ENERGIA S/A",
+      "rows": 3248,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "VBBR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VITT3",
+      "name": "VITTIA S.A.",
+      "rows": 2559,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "VITT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VIVA3",
+      "name": "VIVARA PARTICIPAÇÕES S.A.",
+      "rows": 3257,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "VIVA3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VIVR3",
+      "name": "VIVER",
+      "rows": 1273,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:15:00",
+      "file": "VIVR3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VIVT3",
+      "name": "TELEFÔNICA BRASIL",
+      "rows": 3260,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "VIVT3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VLID3",
+      "name": "AMERICAN BANKNOTE COMPANY",
+      "rows": 3230,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "VLID3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VSTE3",
+      "name": "LE LIS BLANC DEUX",
+      "rows": 566,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:05:00",
+      "file": "VSTE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VTRU3",
+      "name": "VITRU EDUCAÇÃO S.A.",
+      "rows": 3258,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "VTRU3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VULC3",
+      "name": "VULCABRAS S/A.",
+      "rows": 3261,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "VULC3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "VVEO3",
+      "name": "CM HOSPITALAR S.A",
+      "rows": 2803,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:10:00",
+      "file": "VVEO3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "WEGE3",
+      "name": "WEG SA",
+      "rows": 3255,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "WEGE3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "WEST3",
+      "name": "WESTWING COMÉRCIO VAREJISTA S.A.",
+      "rows": 270,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-21 15:05:00",
+      "file": "WEST3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "WHRL3",
+      "name": "WHIRLPOOL S.A",
+      "rows": 371,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-21 16:50:00",
+      "file": "WHRL3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "WHRL4",
+      "name": "WHIRLPOOL S.A",
+      "rows": 549,
+      "start": "2026-10-26 10:35:00",
+      "end": "2026-12-21 16:50:00",
+      "file": "WHRL4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "WIZC3",
+      "name": "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
+      "rows": 3252,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "WIZC3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "WLMM4",
+      "name": "WLM",
+      "rows": 181,
+      "start": "2026-10-26 10:40:00",
+      "end": "2026-12-22 10:00:00",
+      "file": "WLMM4_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    },
+    {
+      "ticker": "YDUQ3",
+      "name": "ESTACIO PARTICIPAÇÕES SA",
+      "rows": 3246,
+      "start": "2026-10-26 10:45:00",
+      "end": "2026-12-22 11:20:00",
+      "file": "YDUQ3_5m.csv",
+      "base_interval": "5m",
+      "derived_intervals": [
+        "10m",
+        "15m",
+        "30m",
+        "60m",
+        "120m"
+      ]
+    }
+  ],
+  "failed_count": 105,
+  "failed": [
+    {
+      "ticker": "AFLT3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "AGXY3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "AHEB3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "AHEB5",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "AHEB6",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "AMBP3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "ARND3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "AVLL3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "B1003",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BALM3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BAUH4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BDLL3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BDLL4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BGIP3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BMIN3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BMIN4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BNBR3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BPAR3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BRKM6",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BRSR5",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BSLI3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "BSLI4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CALI3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CASN3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CASN4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CBEE3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CCTY3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CEDO3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CEDO4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CEEB3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CEEB5",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CEED3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CEED4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CEGR3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CGAS3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CLSC3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "COCE3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CRPG3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CRPG6",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CTKA3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CTKA4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CTNM4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CTSA3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "CTSA4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "DOHL3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "DOHL4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "DTCY3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "EALT3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "EKTR3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "EKTR4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "ENMT4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "EQMA3B",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "EQPA5",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "ESTR4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "EUCA3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "FIEI3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "FIGE3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "FRIO3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "GEPA3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "GEPA4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "GPAR3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "GSHP3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "HAGA3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "HBTS5",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "HETA4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "HOOT4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "IGTI4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "JOPA3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "JOPA4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MAPT3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MMAQ3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MMAQ4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MNDL3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MSPA3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MSPA4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MTSA3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MTSA4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MWET3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "MWET4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "NEXP3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "NORD3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "OIBR3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "OIBR4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "OSXB3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "PATI3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "PATI4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "PEAB3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "PEAB4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "PLAS3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "RPAD3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "RPAD5",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "RPAD6",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "RPMG3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "RVEE3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "SHUL3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "SNSY3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "SNSY6",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "SOND3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "SOND5",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "SOND6",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "TEKA3",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "TEKA4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "TXRX4",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "USIM6",
+      "reason": "menos de 100 candles intradiários"
+    },
+    {
+      "ticker": "WLMM3",
+      "reason": "menos de 100 candles intradiários"
+    }
+  ]
 }

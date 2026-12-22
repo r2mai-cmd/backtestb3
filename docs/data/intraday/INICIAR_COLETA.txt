@@ -1,1 +1,0 @@
-Reexecutar a primeira carga intradiária usando o workflow atualizado com rebase antes do push.
