@@ -18,8 +18,8 @@
 <div id="view-research" class="view">
 <section class="strategybar panel"><div class="strat-title"><span class="iconbox">⌘</span><div><b>Strategy Designer</b><small>Configure, execute and inspect systematic trading rules</small></div></div>
 <div class="field strategy"><label>ESTRATÉGIA</label><select id="strategy"><option value="rsi">RSI(2) — Mean Reversion</option><option value="cross">Moving Average Crossover</option><option value="donchian">Donchian Breakout</option><option value="bollinger">Bollinger Reversion</option><option value="momentum">Momentum / ROC</option></select></div>
-<div class="field"><label>PARÂMETRO A</label><input id="p1" type="number" value="2" min="2" max="250"></div><div class="field"><label>PARÂMETRO B</label><input id="p2" type="number" value="25" min="1" max="250"></div>
-<div class="field"><label>ENTRADA / LIMIAR</label><input id="entry" type="number" value="25" step="0.5"></div><div class="field"><label>SAÍDA / LIMIAR</label><input id="exit" type="number" value="70" step="0.5"></div>
+<div class="field"><label id="p1Label">PERÍODO RSI</label><input id="p1" type="number" value="2" min="2" max="250"></div><div class="field"><label id="p2Label">RSI SAÍDA</label><input id="p2" type="number" value="70" min="1" max="250"></div>
+<div class="field"><label>ENTRADA / LIMIAR</label><input id="entry" type="number" value="25" step="0.5"></div>
 <div class="field"><label>STOP LOSS (%)</label><input id="stop" type="number" value="0" min="0" step="0.5"></div><div class="field"><label>TAKE PROFIT (%)</label><input id="target" type="number" value="0" min="0" step="0.5"></div>
 <button class="btn primary run" id="run">▶ Executar backtest</button></section>
 <div class="sectionhead"><div><h2>Performance Overview</h2><p>Portfolio results · marked to market · net of trading costs</p></div><span id="runInfo" class="muted">Nenhum backtest executado</span></div>
