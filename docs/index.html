@@ -1,38 +1,64 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>B3 Lab — Strategy & Backtesting</title><link rel="stylesheet" href="styles.css">
+<title>B3 Lab — Estratégias e Backtests</title><link rel="stylesheet" href="styles.css">
 </head><body>
 <div class="shell">
-<aside class="sidebar"><div class="brand"><span class="brandmark">B3</span><div><b>B3 LAB</b><small>QUANTITATIVE WORKSPACE</small></div></div>
-<div class="navlabel">WORKSPACE</div><button class="nav active" data-view="research"><span>◫</span> Strategy Lab</button><button class="nav" data-view="optimizer"><span>⌗</span> Optimizer</button><button class="nav" data-view="data"><span>▤</span> Market Data</button><div class="sidefoot"><span class="dot green"></span><span id="dataState">Conectando à base...</span><small>Daily bars · B3 equities</small></div></aside>
+<aside class="sidebar">
+  <div class="brand"><span class="brandmark">B3</span><div><b>B3 LAB</b><small>LABORATÓRIO QUANTITATIVO</small></div></div>
+  <div class="navlabel">AMBIENTE DE TRABALHO</div>
+  <button class="nav active" data-view="research"><span>◫</span> Estratégias</button>
+  <button class="nav" data-view="optimizer"><span>⌗</span> Otimizador</button>
+  <button class="nav" data-view="data"><span>▤</span> Dados de mercado</button>
+  <div class="sidefoot"><span class="dot green"></span><span id="dataState">Conectando à base...</span><small>Histórico diário · Ações B3</small></div>
+</aside>
 <main>
-<header class="topbar"><div><span class="eyebrow">RESEARCH ENVIRONMENT</span><h1 id="pageTitle">Strategy Lab</h1></div><div class="topright"><span class="pill"><i class="dot green"></i> LOCAL ENGINE</span><button class="btn ghost" id="refreshData">↻ Atualizar base</button></div></header>
+<header class="topbar"><div><span class="eyebrow">PESQUISA E SIMULAÇÃO</span><h1 id="pageTitle">Laboratório de estratégias</h1></div><div class="topright"><span class="pill"><i class="dot green"></i> MOTOR LOCAL</span><button class="btn ghost" id="refreshData">↻ Atualizar catálogo</button></div></header>
+
 <section class="toolbar">
-<div class="field wide"><label>UNIVERSO / ATIVOS</label><input id="assetSearch" placeholder="Buscar ticker (ex.: PETR4)"><select id="assets" multiple size="1" aria-label="Ativos"></select><small id="assetCount">Carregando ativos...</small></div>
-<div class="field"><label>DATA INICIAL</label><input id="startDate" type="date"></div><div class="field"><label>DATA FINAL</label><input id="endDate" type="date"></div>
-<div class="field"><label>CAPITAL INICIAL (R$)</label><input id="capital" type="number" value="100000" min="1000" step="1000"></div>
-<div class="field"><label>POSIÇÃO (%)</label><input id="positionSize" type="number" value="100" min="1" max="100" step="1"></div>
-<div class="field"><label>CUSTO / ORDEM (%)</label><input id="commission" type="number" value="0.03" min="0" step="0.01"></div>
-<div class="field"><label>SLIPPAGE (%)</label><input id="slippage" type="number" value="0.05" min="0" step="0.01"></div>
+  <div class="field wide"><label>ATIVOS</label><input id="assetSearch" placeholder="Buscar ativo (ex.: PETR4)"><select id="assets" multiple size="1" aria-label="Selecionar ativos"></select><small id="assetCount">Carregando ativos...</small></div>
+  <div class="field"><label>PERIODICIDADE</label><select id="timeframe"><option value="1d">Diário (1D)</option><option value="1w">Semanal (1S)</option><option value="1mo">Mensal (1M)</option><option value="3mo">Trimestral (1T)</option></select><small id="timeframeHint">Candles diários da base</small></div>
+  <div class="field"><label>DATA INICIAL</label><input id="startDate" type="date"></div>
+  <div class="field"><label>DATA FINAL</label><input id="endDate" type="date"></div>
+  <div class="field"><label>CAPITAL INICIAL (R$)</label><input id="capital" type="number" value="100000" min="1000" step="1000"></div>
+  <div class="field"><label>POSIÇÃO (%)</label><input id="positionSize" type="number" value="100" min="1" max="100" step="1"></div>
+  <div class="field"><label>CUSTO POR ORDEM (%)</label><input id="commission" type="number" value="0.03" min="0" step="0.01"></div>
+  <div class="field"><label>DERRAPAGEM (%)</label><input id="slippage" type="number" value="0.05" min="0" step="0.01"></div>
 </section>
+
 <div id="view-research" class="view">
-<section class="strategybar panel"><div class="strat-title"><span class="iconbox">⌘</span><div><b>Strategy Designer</b><small>Configure, execute and inspect systematic trading rules</small></div></div>
-<div class="field strategy"><label>ESTRATÉGIA</label><select id="strategy"><option value="rsi">RSI(2) — Mean Reversion</option><option value="cross">Moving Average Crossover</option><option value="donchian">Donchian Breakout</option><option value="bollinger">Bollinger Reversion</option><option value="momentum">Momentum / ROC</option></select></div>
-<div class="field"><label id="p1Label">PERÍODO RSI</label><input id="p1" type="number" value="2" min="2" max="250"></div><div class="field"><label id="p2Label">RSI SAÍDA</label><input id="p2" type="number" value="70" min="1" max="250"></div>
-<div class="field" id="entryField"><label id="entryLabel">RSI COMPRA</label><input id="entry" type="number" value="25" step="0.5"></div>
-<div class="field"><label>STOP LOSS (%)</label><input id="stop" type="number" value="0" min="0" step="0.5"></div><div class="field"><label>TAKE PROFIT (%)</label><input id="target" type="number" value="0" min="0" step="0.5"></div>
-<button class="btn primary run" id="run">▶ Executar backtest</button></section>
-<div class="sectionhead"><div><h2>Performance Overview</h2><p>Portfolio results · marked to market · net of trading costs</p></div><span id="runInfo" class="muted">Nenhum backtest executado</span></div>
-<div class="metrics" id="metrics"><article><small>NET PROFIT</small><b>—</b><em>Resultado líquido</em></article><article><small>TOTAL RETURN</small><b>—</b><em>Retorno acumulado</em></article><article><small>CAGR</small><b>—</b><em>Retorno anualizado</em></article><article><small>MAX DRAWDOWN</small><b>—</b><em>Queda desde o pico</em></article><article><small>SHARPE RATIO</small><b>—</b><em>Retorno / volatilidade</em></article><article><small>PROFIT FACTOR</small><b>—</b><em>Lucros / perdas</em></article><article><small>WIN RATE</small><b>—</b><em>Operações vencedoras</em></article><article><small>TRADES</small><b>—</b><em>Operações encerradas</em></article></div>
-<div class="chartgrid"><section class="panel chartpanel"><div class="panelhead"><div><h3>Equity Curve</h3><small>Strategy portfolio vs. buy &amp; hold benchmark</small></div><span class="legend"><i class="line blue"></i>Strategy <i class="line gray"></i>Benchmark</span></div><canvas id="equity"></canvas></section><section class="panel chartpanel"><div class="panelhead"><div><h3>Drawdown</h3><small>Peak-to-trough decline</small></div><span class="legend"><i class="line red"></i>Drawdown</span></div><canvas id="drawdown"></canvas></section></div>
-<section class="panel"><div class="panelhead"><div><h3>Trade Log</h3><small>Executions at next session open · costs included</small></div><button class="btn ghost small" id="exportTrades">⇩ Exportar CSV</button></div><div class="tablewrap"><table id="trades"><thead><tr><th>ATIVO</th><th>ENTRADA</th><th>SAÍDA</th><th>QTD.</th><th>PREÇO ENTRADA</th><th>PREÇO SAÍDA</th><th>RESULTADO</th><th>RETORNO</th><th>MOTIVO</th></tr></thead><tbody><tr><td colspan="9" class="empty">Execute um backtest para visualizar as operações.</td></tr></tbody></table></div></section>
+<section class="strategybar panel">
+  <div class="strat-title"><span class="iconbox">⌘</span><div><b>Editor de estratégias</b><small>Configure regras, execute e analise os resultados</small></div></div>
+  <div class="field strategy"><label>ESTRATÉGIA</label><select id="strategy"><option value="rsi">IFR(2) — Reversão à média</option><option value="cross">Cruzamento de médias</option><option value="donchian">Rompimento Donchian</option><option value="bollinger">Bandas de Bollinger</option><option value="momentum">Momentum / ROC</option></select></div>
+  <div class="field"><label id="p1Label">PERÍODO IFR</label><input id="p1" type="number" value="2" min="2" max="250"></div>
+  <div class="field"><label id="p2Label">IFR DE SAÍDA</label><input id="p2" type="number" value="70" min="1" max="250"></div>
+  <div class="field" id="entryField"><label id="entryLabel">IFR DE COMPRA</label><input id="entry" type="number" value="25" step="0.5"></div>
+  <div class="field"><label>STOP LOSS (%)</label><input id="stop" type="number" value="0" min="0" step="0.5"></div>
+  <div class="field"><label>ALVO DE LUCRO (%)</label><input id="target" type="number" value="0" min="0" step="0.5"></div>
+  <button class="btn primary run" id="run">▶ Executar backtest</button>
+</section>
+
+<div class="sectionhead"><div><h2>Visão geral do desempenho</h2><p>Resultado da carteira, marcado a mercado e líquido dos custos operacionais</p></div><span id="runInfo" class="muted">Nenhum backtest executado</span></div>
+<div class="metrics" id="metrics">
+  <article><small>LUCRO LÍQUIDO</small><b>—</b><em>Resultado após custos</em></article><article><small>RETORNO TOTAL</small><b>—</b><em>Variação acumulada</em></article><article><small>CAGR</small><b>—</b><em>Retorno anualizado</em></article><article><small>DRAWDOWN MÁXIMO</small><b>—</b><em>Queda desde o pico</em></article><article><small>ÍNDICE DE SHARPE</small><b>—</b><em>Retorno ajustado ao risco</em></article><article><small>FATOR DE LUCRO</small><b>—</b><em>Lucros divididos pelas perdas</em></article><article><small>TAXA DE ACERTO</small><b>—</b><em>Operações vencedoras</em></article><article><small>OPERAÇÕES</small><b>—</b><em>Operações encerradas</em></article>
 </div>
-<div id="view-optimizer" class="view hidden"><div class="sectionhead"><div><h2>Parameter Optimizer</h2><p>Grid search over two parameters, ranked by selected objective</p></div></div>
-<section class="panel optimizer"><div class="field"><label>PARÂMETRO A · MIN:MAX:STEP</label><input id="rangeA" value="2:20:2"></div><div class="field"><label>PARÂMETRO B · MIN:MAX:STEP</label><input id="rangeB" value="15:80:5"></div><div class="field"><label>OBJETIVO</label><select id="objective"><option value="cagr">CAGR</option><option value="return">Retorno total</option><option value="sharpe">Sharpe</option><option value="pf">Profit Factor</option></select></div><button class="btn primary" id="optimize">⌗ Otimizar parâmetros</button></section>
-<section class="panel"><div class="panelhead"><div><h3>Optimization Results</h3><small id="optInfo">Aguardando otimização</small></div></div><div class="tablewrap"><table id="optTable"><thead><tr><th>#</th><th>PARAM A</th><th>PARAM B</th><th>CAGR</th><th>RETORNO</th><th>MAX DD</th><th>SHARPE</th><th>PROFIT FACTOR</th><th>TRADES</th><th></th></tr></thead><tbody><tr><td colspan="10" class="empty">Defina as faixas e execute a otimização.</td></tr></tbody></table></div></section></div>
-<div id="view-data" class="view hidden"><div class="sectionhead"><div><h2>Market Data Manager</h2><p>Daily adjusted OHLCV · Local CSV repository</p></div><label class="btn ghost upload">＋ Importar CSV<input type="file" id="csvFiles" accept=".csv,.txt" multiple hidden></label></div>
-<div class="metrics compact" id="dataMetrics"><article><small>ATIVOS DISPONÍVEIS</small><b>—</b><em>No histórico local</em></article><article><small>ÚLTIMA ATUALIZAÇÃO</small><b>—</b><em>GitHub Actions</em></article><article><small>JANELA DE DADOS</small><b>4 anos</b><em>3 anos + warm-up</em></article></div>
-<section class="panel"><div class="panelhead"><div><h3>Universe Coverage</h3><small id="dataSource">Fonte e status da base</small></div><input id="dataFilter" class="searchsmall" placeholder="Filtrar ativos"></div><div class="tablewrap"><table id="dataTable"><thead><tr><th>TICKER</th><th>NOME</th><th>PRIMEIRO PREGÃO</th><th>ÚLTIMO PREGÃO</th><th>BARRAS</th><th>STATUS</th></tr></thead><tbody><tr><td colspan="6" class="empty">Carregando catálogo de dados...</td></tr></tbody></table></div></section>
-<section class="panel note"><b>Proveniência e limitações</b><p>O universo de ações é obtido do catálogo aberto da Lummios (CC BY 4.0). As séries históricas são consultadas no Yahoo Finance via yfinance, com preços ajustados e frequência diária. A fonte não é oficial da B3 e pode ter falhas, lacunas ou tickers sem cobertura. O simulador não envia ordens.</p><p>Dados: <a href="https://lummios.com.br" target="_blank" rel="noopener">Lummios</a>, licença CC BY 4.0. Cotações: Yahoo Finance.</p></section></div>
-<footer> B3 LAB <span>Research only · Not investment advice</span><span id="status">Pronto.</span></footer>
+<div class="chartgrid">
+  <section class="panel chartpanel"><div class="panelhead"><div><h3>Curva de patrimônio</h3><small>Evolução da estratégia em comparação com manter o ativo</small></div><span class="legend"><i class="line blue"></i>Estratégia <i class="line gray"></i>Compra e manutenção</span></div><canvas id="equity"></canvas></section>
+  <section class="panel chartpanel"><div class="panelhead"><div><h3>Rebaixamento (drawdown)</h3><small>Queda percentual em relação ao pico anterior</small></div><span class="legend"><i class="line red"></i>Drawdown</span></div><canvas id="drawdown"></canvas></section>
+</div>
+<section class="panel"><div class="panelhead"><div><h3>Histórico de operações</h3><small>Execução na abertura do candle seguinte ao sinal; custos incluídos</small></div><button class="btn ghost small" id="exportTrades">⇩ Exportar CSV</button></div><div class="tablewrap"><table id="trades"><thead><tr><th>ATIVO</th><th>ENTRADA</th><th>SAÍDA</th><th>QUANTIDADE</th><th>PREÇO DE ENTRADA</th><th>PREÇO DE SAÍDA</th><th>RESULTADO</th><th>RETORNO</th><th>MOTIVO</th></tr></thead><tbody><tr><td colspan="9" class="empty">Execute um backtest para visualizar as operações.</td></tr></tbody></table></div></section>
+</div>
+
+<div id="view-optimizer" class="view hidden">
+  <div class="sectionhead"><div><h2>Otimizador de parâmetros</h2><p>Teste combinações de dois parâmetros e classifique os resultados pelo objetivo escolhido</p></div></div>
+  <section class="panel optimizer"><div class="field"><label>PARÂMETRO A · MÍNIMO:MÁXIMO:PASSO</label><input id="rangeA" value="2:20:2"></div><div class="field"><label>PARÂMETRO B · MÍNIMO:MÁXIMO:PASSO</label><input id="rangeB" value="55:85:5"></div><div class="field"><label>CLASSIFICAR POR</label><select id="objective"><option value="cagr">CAGR</option><option value="return">Retorno total</option><option value="sharpe">Índice de Sharpe</option><option value="pf">Fator de lucro</option></select></div><button class="btn primary" id="optimize">⌗ Otimizar parâmetros</button></section>
+  <section class="panel"><div class="panelhead"><div><h3>Resultados da otimização</h3><small id="optInfo">Aguardando otimização</small></div></div><div class="tablewrap"><table id="optTable"><thead><tr><th>POSIÇÃO</th><th>PARÂMETRO A</th><th>PARÂMETRO B</th><th>CAGR</th><th>RETORNO</th><th>DRAWDOWN MÁX.</th><th>SHARPE</th><th>FATOR DE LUCRO</th><th>OPERAÇÕES</th><th></th></tr></thead><tbody><tr><td colspan="10" class="empty">Defina as faixas e execute a otimização.</td></tr></tbody></table></div></section>
+</div>
+
+<div id="view-data" class="view hidden">
+  <div class="sectionhead"><div><h2>Gerenciador de dados de mercado</h2><p>Cotações diárias ajustadas de abertura, máxima, mínima, fechamento e volume</p></div><label class="btn ghost upload">＋ Importar CSV<input type="file" id="csvFiles" accept=".csv,.txt" multiple hidden></label></div>
+  <div class="metrics compact" id="dataMetrics"><article><small>ATIVOS COM 3+ ANOS</small><b>—</b><em>Histórico para testes longos</em></article><article><small>HISTÓRICO PARCIAL</small><b>—</b><em>Menos de 900 pregões</em></article><article><small>JANELA DA BASE</small><b>4 anos</b><em>3 anos + aquecimento</em></article></div>
+  <section class="panel"><div class="panelhead"><div><h3>Cobertura do universo</h3><small id="dataSource">Fonte e situação da base</small></div><input id="dataFilter" class="searchsmall" placeholder="Filtrar ativos"></div><div class="tablewrap"><table id="dataTable"><thead><tr><th>CÓDIGO</th><th>EMPRESA</th><th>PRIMEIRO PREGÃO</th><th>ÚLTIMO PREGÃO</th><th>CANDLES</th><th>SITUAÇÃO</th></tr></thead><tbody><tr><td colspan="6" class="empty">Carregando catálogo de dados...</td></tr></tbody></table></div></section>
+  <section class="panel note"><b>Origem dos dados e limitações</b><p>O universo de ações vem do catálogo aberto da Lummios (licença CC BY 4.0). As cotações são consultadas no Yahoo Finance por meio do yfinance, com preços ajustados e frequência diária. O Yahoo Finance não é uma fonte oficial da B3 e pode apresentar lacunas ou indisponibilidade. O simulador não envia ordens.</p><p>Universo: <a href="https://lummios.com.br" target="_blank" rel="noopener">Lummios</a>. Cotações: Yahoo Finance.</p><p>As periodicidades semanal, mensal e trimestral são agregadas a partir dos candles diários. Dados intradiários (minutos/horas) ainda não fazem parte desta base.</p></section>
+</div>
+<footer>B3 LAB <span>Ferramenta de pesquisa · Não é recomendação de investimento</span><span id="status">Pronto.</span></footer>
 </main></div><script src="app.js"></script></body></html>
