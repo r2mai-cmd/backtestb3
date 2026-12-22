@@ -1,0 +1,35 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bancada B3 – backtests</title>
+<style>
+:root{--bg:#eef1f4;--p:#fff;--t:#14243a;--l:#c5ced8;--a:#0b5cad;--u:#087f5b;--d:#c92a2a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#101a27;--p:#172436;--t:#e5ecf4;--l:#33465e;--a:#6db3ff;--u:#4fd1a5;--d:#ff8787;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:14px system-ui,sans-serif}
+header{padding:10px 16px;border-bottom:3px solid var(--a);font-size:20px;font-weight:700}
+main{display:grid;grid-template-columns:360px minmax(0,1fr);gap:12px;padding:12px}@media(max-width:800px){main{display:block}}
+section{background:var(--p);border:1px solid var(--l);padding:12px;margin-bottom:12px}
+label{display:block;margin:8px 0 2px}input,select,textarea,button{font:inherit;width:100%;padding:6px;background:var(--p);color:var(--t);border:1px solid var(--l)}
+textarea{font:12px ui-monospace,monospace;height:190px}button{background:var(--a);color:var(--p);margin-top:8px;cursor:pointer;font-weight:600}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:6px}canvas{width:100%;height:240px}
+.m{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}.m b{display:block;font-size:18px}
+.s{overflow:auto;max-height:360px}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--l);padding:4px 8px;text-align:right;white-space:nowrap}
+.u{color:var(--u)}.d{color:var(--d)}
+</style></head><body>
+<header>Bancada B3</header><main><div>
+<section><label>Ativos (Ctrl/Cmd para vários)</label><select id="sym" multiple size="7"></select>
+<label>Ou importe CSV (data,abertura,máxima,mínima,fechamento,volume)</label><input type="file" id="csv" accept=".csv" multiple>
+<button id="demo">Carregar dados fictícios de demonstração</button></section>
+<section><label>Estratégia</label><select id="preset"></select><textarea id="code" spellcheck="false"></textarea>
+<div class="g"><div><label>p.a</label><input id="a" type="number"></div><div><label>p.b</label><input id="b" type="number"></div>
+<div><label>Início</label><input id="de" type="date"></div><div><label>Fim</label><input id="ate" type="date"></div>
+<div><label>Capital (R$)</label><input id="cap" type="number" value="100000"></div><div><label>Por posição (%)</label><input id="size" type="number" value="20"></div>
+<div><label>Custo por ordem (%)</label><input id="fee" type="number" value="0.03" step="0.01"></div><div><label>Slippage (%)</label><input id="slip" type="number" value="0.05" step="0.01"></div>
+<div><label>Stop loss (%, 0=sem)</label><input id="stop" type="number" value="0"></div><div><label>Alvo (%, 0=sem)</label><input id="alvo" type="number" value="0"></div></div>
+<button id="run">Rodar backtest</button>
+<label>Otimizar: valores de p.a e p.b (mín:máx:passo)</label><div class="g"><input id="ra" value="5:30:5"><input id="rb" value="20:100:10"></div><button id="opt">Otimizar</button></section>
+</div><div>
+<section id="msg" role="status">Escolha os ativos e rode o backtest.</section>
+<section><div class="m" id="met"></div></section>
+<section>Patrimônio (azul) e comprar e segurar os mesmos ativos (cinza)<canvas id="eq"></canvas>Drawdown (%)<canvas id="dd"></canvas></section>
+<section><label>Gráfico do ativo (▲ compra, ▼ venda)</label><select id="gs"></select><canvas id="px"></canvas></section>
+<section><button id="exp">Exportar operações (CSV)</button><div class="s"><table id="tr"></table></div></section>
+<section class="s"><table id="ot"></table></section>
+</div></main><script src="app.js"></script></body></html>
