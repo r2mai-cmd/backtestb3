@@ -1,0 +1,19 @@
+{
+  "updated": null,
+  "source": "Yahoo Finance via yfinance · fonte não oficial da B3",
+  "base_interval": "5m",
+  "derived_intervals": [
+    "5m",
+    "10m",
+    "15m",
+    "30m",
+    "60m",
+    "120m"
+  ],
+  "lookback_days": 59,
+  "timezone": "America/Sao_Paulo",
+  "assets_count": 0,
+  "assets": [],
+  "failed_count": 0,
+  "failed": []
+}
