@@ -1,0 +1,10 @@
+{
+  "updated": null,
+  "source": "Lummios · CC BY 4.0",
+  "provider": "Yahoo Finance via yfinance · adjusted daily OHLCV",
+  "stored_years": 4,
+  "test_window_years": 3,
+  "assets": [],
+  "failed_count": 0,
+  "failed": []
+}
