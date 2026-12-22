@@ -1,0 +1,1 @@
+Arquivo de gatilho para a primeira carga de candles de 5 minutos. Será removido pelo GitHub Actions após a coleta.
