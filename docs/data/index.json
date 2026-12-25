@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "Lummios · CC BY 4.0",
   "provider": "Yahoo Finance via yfinance · adjusted daily OHLCV",
   "stored_years": 4,
@@ -64,25 +64,25 @@
     {
       "ticker": "AHEB3",
       "name": "SÃO PAULO TURISMO S. A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "AHEB3.csv"
     },
     {
       "ticker": "AHEB5",
       "name": "SÃO PAULO TURISMO S. A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "AHEB5.csv"
     },
     {
       "ticker": "AHEB6",
       "name": "SÃO PAULO TURISMO S. A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "AHEB6.csv"
     },
     {
@@ -160,9 +160,9 @@
     {
       "ticker": "AMBP3",
       "name": "AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "AMBP3.csv"
     },
     {
@@ -240,9 +240,9 @@
     {
       "ticker": "AVLL3",
       "name": "ALPHAVILLE S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "AVLL3.csv"
     },
     {
@@ -328,9 +328,9 @@
     {
       "ticker": "B1003",
       "name": "CIABRASF - CIA. BRASILEIRA DE SERVIÇOS FINANCEIROS S.A.",
-      "rows": 395,
+      "rows": 396,
       "start": "2025-05-27",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "B1003.csv"
     },
     {
@@ -344,9 +344,9 @@
     {
       "ticker": "BALM3",
       "name": "BAUMER",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "BALM3.csv"
     },
     {
@@ -448,9 +448,9 @@
     {
       "ticker": "BGIP3",
       "name": "BANESE",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "BGIP3.csv"
     },
     {
@@ -520,9 +520,9 @@
     {
       "ticker": "BMIN3",
       "name": "BANCO MERCANTIL DE INVESTIMENTOS SA",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "BMIN3.csv"
     },
     {
@@ -568,7 +568,7 @@
     {
       "ticker": "BOVA11",
       "name": "BOVA11",
-      "rows": 995,
+      "rows": 996,
       "start": "2022-12-26",
       "end": "2026-12-23",
       "file": "BOVA11.csv"
@@ -600,9 +600,9 @@
     {
       "ticker": "BPAR3",
       "name": "BANPARÁ S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "BPAR3.csv"
     },
     {
@@ -656,9 +656,9 @@
     {
       "ticker": "BRKM6",
       "name": "BRASKEM",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "BRKM6.csv"
     },
     {
@@ -672,9 +672,9 @@
     {
       "ticker": "BRSR5",
       "name": "BANRISUL S/A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "BRSR5.csv"
     },
     {
@@ -696,25 +696,25 @@
     {
       "ticker": "BSLI3",
       "name": "BRB",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "BSLI3.csv"
     },
     {
       "ticker": "BSLI4",
       "name": "BRB",
-      "rows": 989,
+      "rows": 990,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "BSLI4.csv"
     },
     {
       "ticker": "CALI3",
       "name": "CAL S/A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CALI3.csv"
     },
     {
@@ -744,17 +744,17 @@
     {
       "ticker": "CASN3",
       "name": "CASAN",
-      "rows": 38,
+      "rows": 39,
       "start": "2026-10-28",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CASN3.csv"
     },
     {
       "ticker": "CASN4",
       "name": "CASAN",
-      "rows": 36,
+      "rows": 37,
       "start": "2026-10-30",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CASN4.csv"
     },
     {
@@ -776,9 +776,9 @@
     {
       "ticker": "CCTY3",
       "name": "BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A.",
-      "rows": 414,
+      "rows": 415,
       "start": "2025-04-29",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CCTY3.csv"
     },
     {
@@ -816,17 +816,17 @@
     {
       "ticker": "CEDO3",
       "name": "CIA. DE FIAÇÃO E TECIDOS CEDRO CACHOEIRA",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CEDO3.csv"
     },
     {
       "ticker": "CEDO4",
       "name": "CIA. DE FIAÇÃO E TECIDOS CEDRO CACHOEIRA",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CEDO4.csv"
     },
     {
@@ -848,25 +848,25 @@
     {
       "ticker": "CEED3",
       "name": "CEEE-D",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CEED3.csv"
     },
     {
       "ticker": "CEED4",
       "name": "CEEE-D",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CEED4.csv"
     },
     {
       "ticker": "CEGR3",
       "name": "CEG",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CEGR3.csv"
     },
     {
@@ -984,9 +984,9 @@
     {
       "ticker": "CRPG3",
       "name": "MILLENNIUM INORGANIC CHEMICALS DO BRASIL",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CRPG3.csv"
     },
     {
@@ -1000,9 +1000,9 @@
     {
       "ticker": "CRPG6",
       "name": "MILLENNIUM INORGANIC CHEMICALS DO BRASIL",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CRPG6.csv"
     },
     {
@@ -1056,41 +1056,41 @@
     {
       "ticker": "CTKA3",
       "name": "KARSTEN",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CTKA3.csv"
     },
     {
       "ticker": "CTKA4",
       "name": "KARSTEN",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CTKA4.csv"
     },
     {
       "ticker": "CTNM4",
       "name": "COTEMINAS",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CTNM4.csv"
     },
     {
       "ticker": "CTSA3",
       "name": "SANTANENSE",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CTSA3.csv"
     },
     {
       "ticker": "CTSA4",
       "name": "SANTANENSE",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "CTSA4.csv"
     },
     {
@@ -1184,9 +1184,9 @@
     {
       "ticker": "DOHL3",
       "name": "DOHLER",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "DOHL3.csv"
     },
     {
@@ -1264,17 +1264,17 @@
     {
       "ticker": "EKTR3",
       "name": "ELEKTRO REDES S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "EKTR3.csv"
     },
     {
       "ticker": "EKTR4",
       "name": "ELEKTRO REDES S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "EKTR4.csv"
     },
     {
@@ -1360,9 +1360,9 @@
     {
       "ticker": "EQMA3B",
       "name": "EQUATORIAL MARANHÃO DISTRIBUIDORA DE ENERGIA S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "EQMA3B.csv"
     },
     {
@@ -1376,9 +1376,9 @@
     {
       "ticker": "EQPA5",
       "name": "EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "EQPA5.csv"
     },
     {
@@ -1416,9 +1416,9 @@
     {
       "ticker": "EUCA3",
       "name": "EUCATEX",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "EUCA3.csv"
     },
     {
@@ -1472,17 +1472,17 @@
     {
       "ticker": "FIEI3",
       "name": "CR2 EMPREENDIMENTOS IMOBILIÁRIOS S/A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "FIEI3.csv"
     },
     {
       "ticker": "FIGE3",
       "name": "INVESTIMENTOS BEMGE",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "FIGE3.csv"
     },
     {
@@ -1512,17 +1512,17 @@
     {
       "ticker": "FRIO3",
       "name": "METALFRIO SOLUTIONS S/A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "FRIO3.csv"
     },
     {
       "ticker": "GEPA3",
       "name": "DUKE ENERGY INT,GERAÇÃO PARANAPANEMA SA",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "GEPA3.csv"
     },
     {
@@ -1592,9 +1592,9 @@
     {
       "ticker": "GPAR3",
       "name": "CELGPAR",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "GPAR3.csv"
     },
     {
@@ -1608,9 +1608,9 @@
     {
       "ticker": "GSHP3",
       "name": "GENERAL SHOPPING BRASIL SA",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "GSHP3.csv"
     },
     {
@@ -1664,25 +1664,25 @@
     {
       "ticker": "HBTS5",
       "name": "CIA HABITASUL DE PARTICIPAÇÕES",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "HBTS5.csv"
     },
     {
       "ticker": "HETA3",
       "name": "HERCULES S/A",
-      "rows": 15,
+      "rows": 16,
       "start": "2026-12-02",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "HETA3.csv"
     },
     {
       "ticker": "HETA4",
       "name": "HERCULES S/A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "HETA4.csv"
     },
     {
@@ -1728,9 +1728,9 @@
     {
       "ticker": "IGTI4",
       "name": "IGUATEMI S.A.",
-      "rows": 940,
+      "rows": 941,
       "start": "2023-03-17",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "IGTI4.csv"
     },
     {
@@ -1840,17 +1840,17 @@
     {
       "ticker": "JOPA3",
       "name": "JOSAPAR S/A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "JOPA3.csv"
     },
     {
       "ticker": "JOPA4",
       "name": "JOSAPAR S/A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "JOPA4.csv"
     },
     {
@@ -1992,9 +1992,9 @@
     {
       "ticker": "MAPT3",
       "name": "CIA MARCOPOLO",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "MAPT3.csv"
     },
     {
@@ -2048,9 +2048,9 @@
     {
       "ticker": "MGEL4",
       "name": "MANGELS",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "MGEL4.csv"
     },
     {
@@ -2080,17 +2080,17 @@
     {
       "ticker": "MMAQ3",
       "name": "MINASMÁQUINAS S/A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "MMAQ3.csv"
     },
     {
       "ticker": "MMAQ4",
       "name": "MINASMÁQUINAS S/A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "MMAQ4.csv"
     },
     {
@@ -2136,17 +2136,17 @@
     {
       "ticker": "MSPA3",
       "name": "MELHORAMENTOS",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "MSPA3.csv"
     },
     {
       "ticker": "MSPA4",
       "name": "MELHORAMENTOS",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "MSPA4.csv"
     },
     {
@@ -2160,9 +2160,9 @@
     {
       "ticker": "MTSA3",
       "name": "METISA",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "MTSA3.csv"
     },
     {
@@ -2184,17 +2184,17 @@
     {
       "ticker": "MWET3",
       "name": "WETZEL S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "MWET3.csv"
     },
     {
       "ticker": "MWET4",
       "name": "WETZEL S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "MWET4.csv"
     },
     {
@@ -2248,9 +2248,9 @@
     {
       "ticker": "ODER4",
       "name": "CONSERVAS ODERICH SA",
-      "rows": 15,
+      "rows": 16,
       "start": "2026-12-02",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "ODER4.csv"
     },
     {
@@ -2320,17 +2320,17 @@
     {
       "ticker": "PATI3",
       "name": "PANATLANTICA",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "PATI3.csv"
     },
     {
       "ticker": "PATI4",
       "name": "PANATLANTICA",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "PATI4.csv"
     },
     {
@@ -2368,9 +2368,9 @@
     {
       "ticker": "PEAB4",
       "name": "CIA. DE PARTICIPAÇÕES ALIANÇA DA BAHIA",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "PEAB4.csv"
     },
     {
@@ -2424,9 +2424,9 @@
     {
       "ticker": "PLAS3",
       "name": "PLASCAR PARTICIPAÇÕES INDUSTRIAIS S.A",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "PLAS3.csv"
     },
     {
@@ -2536,9 +2536,9 @@
     {
       "ticker": "RAIZ4",
       "name": "RAÍZEN S.A.",
-      "rows": 109,
+      "rows": 110,
       "start": "2026-07-17",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "RAIZ4.csv"
     },
     {
@@ -2672,9 +2672,9 @@
     {
       "ticker": "RPAD6",
       "name": "ALFA HOLDINGS",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "RPAD6.csv"
     },
     {
@@ -2808,9 +2808,9 @@
     {
       "ticker": "SHUL3",
       "name": "SCHULZ",
-      "rows": 37,
+      "rows": 38,
       "start": "2026-10-29",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "SHUL3.csv"
     },
     {
@@ -2856,9 +2856,9 @@
     {
       "ticker": "SNSY3",
       "name": "SANSUY S.A. INDÚSTRIA DE PLÁSTICOS",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "SNSY3.csv"
     },
     {
@@ -2872,9 +2872,9 @@
     {
       "ticker": "SNSY6",
       "name": "SANSUY S.A. INDÚSTRIA DE PLÁSTICOS",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "SNSY6.csv"
     },
     {
@@ -2888,25 +2888,25 @@
     {
       "ticker": "SOND3",
       "name": "SONDOTECNICA S/A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "SOND3.csv"
     },
     {
       "ticker": "SOND5",
       "name": "SONDOTECNICA S/A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "SOND5.csv"
     },
     {
       "ticker": "SOND6",
       "name": "SONDOTECNICA S/A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "SOND6.csv"
     },
     {
@@ -2984,17 +2984,17 @@
     {
       "ticker": "TEKA3",
       "name": "TEKA S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "TEKA3.csv"
     },
     {
       "ticker": "TEKA4",
       "name": "TEKA S.A.",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "TEKA4.csv"
     },
     {
@@ -3096,9 +3096,9 @@
     {
       "ticker": "TXRX4",
       "name": "RENAUXVIEW",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "TXRX4.csv"
     },
     {
@@ -3160,9 +3160,9 @@
     {
       "ticker": "USIM6",
       "name": "USIMINAS",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "USIM6.csv"
     },
     {
@@ -3304,9 +3304,9 @@
     {
       "ticker": "WLMM3",
       "name": "WLM",
-      "rows": 996,
+      "rows": 997,
       "start": "2022-12-26",
-      "end": "2026-12-22",
+      "end": "2026-12-23",
       "file": "WLMM3.csv"
     },
     {
@@ -3326,7 +3326,7 @@
       "file": "YDUQ3.csv"
     }
   ],
-  "failed_count": 227,
+  "failed_count": 226,
   "failed": [
     {
       "ticker": "ADMF3",
@@ -3338,10 +3338,6 @@
     },
     {
       "ticker": "AESB3",
-      "reason": "sem barras no período"
-    },
-    {
-      "ticker": "AHEB6",
       "reason": "sem barras no período"
     },
     {
