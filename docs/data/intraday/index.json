@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "Yahoo Finance via yfinance · fonte não oficial da B3",
   "base_interval": "5m",
   "derived_intervals": [
@@ -65,7 +65,7 @@
     {
       "ticker": "AERI3",
       "name": "AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A.",
-      "rows": 1361,
+      "rows": 1362,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "AERI3_5m.csv",
@@ -129,7 +129,7 @@
     {
       "ticker": "ALPA3",
       "name": "ALPARGATAS",
-      "rows": 419,
+      "rows": 420,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:15:00",
       "file": "ALPA3_5m.csv",
@@ -161,7 +161,7 @@
     {
       "ticker": "ALPK3",
       "name": "ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A.",
-      "rows": 2754,
+      "rows": 2755,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:45:00",
       "file": "ALPK3_5m.csv",
@@ -449,7 +449,7 @@
     {
       "ticker": "AZUL3",
       "name": "AZUL S.A.",
-      "rows": 2937,
+      "rows": 2938,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "AZUL3_5m.csv",
@@ -657,7 +657,7 @@
     {
       "ticker": "BHIA3",
       "name": "PONTO FRIO",
-      "rows": 3363,
+      "rows": 3364,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "BHIA3_5m.csv",
@@ -737,7 +737,7 @@
     {
       "ticker": "BMEB4",
       "name": "BANCO MERCANTIL DO BRASIL S/A",
-      "rows": 1727,
+      "rows": 1728,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:45:00",
       "file": "BMEB4_5m.csv",
@@ -849,7 +849,7 @@
     {
       "ticker": "BPAC3",
       "name": "BANCO UBS PACTUAL S/A",
-      "rows": 1617,
+      "rows": 1618,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:45:00",
       "file": "BPAC3_5m.csv",
@@ -1409,7 +1409,7 @@
     {
       "ticker": "CSUD3",
       "name": "CSU DIGITAL S.A.",
-      "rows": 2168,
+      "rows": 2169,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "CSUD3_5m.csv",
@@ -1601,7 +1601,7 @@
     {
       "ticker": "DMVF3",
       "name": "D1000 VAREJO FARMA PARTICIPAÇÕES S.A.",
-      "rows": 2663,
+      "rows": 2664,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:45:00",
       "file": "DMVF3_5m.csv",
@@ -1761,7 +1761,7 @@
     {
       "ticker": "ENGI3",
       "name": "ENERGISA",
-      "rows": 753,
+      "rows": 754,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "ENGI3_5m.csv",
@@ -1889,7 +1889,7 @@
     {
       "ticker": "ETER3",
       "name": "ETERNIT",
-      "rows": 3171,
+      "rows": 3172,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "ETER3_5m.csv",
@@ -2049,7 +2049,7 @@
     {
       "ticker": "GFSA3",
       "name": "GAFISA",
-      "rows": 2750,
+      "rows": 2751,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "GFSA3_5m.csv",
@@ -2209,7 +2209,7 @@
     {
       "ticker": "HBOR3",
       "name": "HELBOR",
-      "rows": 2676,
+      "rows": 2677,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "HBOR3_5m.csv",
@@ -2385,7 +2385,7 @@
     {
       "ticker": "ISAE3",
       "name": "CTEEP",
-      "rows": 303,
+      "rows": 304,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 14:10:00",
       "file": "ISAE3_5m.csv",
@@ -2497,7 +2497,7 @@
     {
       "ticker": "JFEN3",
       "name": "JOÃO FORTES ENGENHARIA S.A.",
-      "rows": 620,
+      "rows": 621,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 15:00:00",
       "file": "JFEN3_5m.csv",
@@ -3105,7 +3105,7 @@
     {
       "ticker": "NUTR3",
       "name": "NUTRIPLANT",
-      "rows": 624,
+      "rows": 625,
       "start": "2026-10-26 10:55:00",
       "end": "2026-12-23 16:50:00",
       "file": "NUTR3_5m.csv",
@@ -3137,7 +3137,7 @@
     {
       "ticker": "OFSA3",
       "name": "OUROFINO S.A.",
-      "rows": 340,
+      "rows": 339,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:45:00",
       "file": "OFSA3_5m.csv",
@@ -3233,7 +3233,7 @@
     {
       "ticker": "PDGR3",
       "name": "PDG REALTY SA EMPREENDIMENTOS E PARTS",
-      "rows": 1800,
+      "rows": 1801,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "PDGR3_5m.csv",
@@ -3505,7 +3505,7 @@
     {
       "ticker": "PTBL3",
       "name": "PORTOBELLO S/A",
-      "rows": 2619,
+      "rows": 2621,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:50:00",
       "file": "PTBL3_5m.csv",
@@ -3649,7 +3649,7 @@
     {
       "ticker": "RCSL4",
       "name": "RECRUSUL",
-      "rows": 2534,
+      "rows": 2535,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:35:00",
       "file": "RCSL4_5m.csv",
@@ -4273,7 +4273,7 @@
     {
       "ticker": "TECN3",
       "name": "TECHNOS SA",
-      "rows": 1687,
+      "rows": 1688,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "TECN3_5m.csv",
@@ -4433,7 +4433,7 @@
     {
       "ticker": "TRIS3",
       "name": "TRISUL",
-      "rows": 3215,
+      "rows": 3216,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "TRIS3_5m.csv",
@@ -4561,7 +4561,7 @@
     {
       "ticker": "USIM3",
       "name": "USIMINAS",
-      "rows": 3276,
+      "rows": 3277,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "USIM3_5m.csv",
@@ -4673,7 +4673,7 @@
     {
       "ticker": "VIVR3",
       "name": "VIVER",
-      "rows": 1376,
+      "rows": 1377,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "VIVR3_5m.csv",
@@ -4769,7 +4769,7 @@
     {
       "ticker": "VVEO3",
       "name": "CM HOSPITALAR S.A",
-      "rows": 2904,
+      "rows": 2905,
       "start": "2026-10-26 10:40:00",
       "end": "2026-12-23 16:55:00",
       "file": "VVEO3_5m.csv",
